@@ -1,0 +1,27 @@
+{
+  "name": "recriando-a-api-da-champions-league-com-nodejs-e-express",
+  "version": "1.0.0",
+  "description": "API REST da Champions League com Node.js, TypeScript e Express (arquitetura em camadas)",
+  "main": "dist/server.js",
+  "scripts": {
+    "dist": "tsup src",
+    "start:dev": "tsx --env-file=.env src/server.ts",
+    "start:watch": "tsx watch --env-file=.env src/server.ts",
+    "start:dist": "npm run dist && node --env-file=.env dist/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "express",
+    "api",
+    "champions-league"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
