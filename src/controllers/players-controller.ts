@@ -14,5 +14,9 @@ export const getPlayerById = async (req: Request, res: Response) => {
 
 export const postPlayer = async (req: Request, res: Response) => {
   const bodyValue = req.body;
-  res.status(200).json(bodyValue);
+  const httpResponse = await service.createPlayerService(bodyValue);
+
+  if (httpResponse) {
+    res.status(httpResponse.statusCode).json(httpResponse.body);
+  }
 };
