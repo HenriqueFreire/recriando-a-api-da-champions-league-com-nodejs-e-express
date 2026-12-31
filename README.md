@@ -17,12 +17,27 @@ API REST em **Node.js + TypeScript + Express** com arquitetura em camadas (N-Lay
 - **Node.js, NPM e TypeScript**
 - Recomendado ter feito o projeto de API com o módulo nativo `http` (base de camadas e arquitetura)
 
+## Arquitetura planejada (N-Layer)
+
+```text
+Client (Web / Mobile / REST Client)
+   │  (porta 3333 · request / response)
+   ▼
+Controllers (players-controller, clubs-controller)
+   ▼
+Services (regras de negócio e validações)
+   ├── Players: GET /api/players · GET /api/players/:id · POST · PATCH · DELETE
+   └── Clubs:   GET /api/clubs
+   ▼
+Repositories (acesso a dados — próximo passo)
+```
+
 ## Referências
 
 - **Instrutor:** Felipe Aguiar — Tech Educator (DIO)
 - **Carga horária:** 5 horas | **Nível:** Básico
 - **Repositório base (DIO):** [digitalinnovationone/formacao-nodejs/tree/main/projeto-champions](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/projeto-champions)
-- **Status:** Em andamento (`3/30` vídeo-aulas)
+- **Status:** Em andamento (`4/30` vídeo-aulas)
 
 ## Roteiro de aulas
 
