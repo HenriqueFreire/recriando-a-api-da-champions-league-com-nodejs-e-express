@@ -1,4 +1,5 @@
 import express from "express";
+import cors from "cors";
 import router from "./routes";
 
 function createApp() {
@@ -6,6 +7,7 @@ function createApp() {
 
   app.use(express.json());
   app.use("/api", router);
+  app.use(cors());
 
   return app;
 }
