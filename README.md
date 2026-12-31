@@ -4,6 +4,12 @@ Desafio de projeto da formação **Node.js Fundamentals (DIO)** — Módulo 6 (*
 
 API REST em **Node.js + TypeScript + Express** com arquitetura em camadas (N-Layer: `routes`, `controllers`, `services`, `repositories`, `models`, `utils`) para gerenciar jogadores e clubes da Champions League.
 
+## Domínio e problema de negócio
+
+- **Domínio:** jogadores da Champions League e suas estatísticas (padrão FIFA/jogos de futebol).
+- **Objetivo:** fornecer uma API REST sempre atualizável com **CRUD completo** (*Create, Read, Update, Delete*) de jogadores, além da listagem de clubes.
+- **Atributos do jogador:** `id`, `name`, `club`, `nationality`, `position` (em inglês) e `statistics`.
+
 ## Pré-requisitos
 
 - **Lógica de programação**
@@ -16,7 +22,7 @@ API REST em **Node.js + TypeScript + Express** com arquitetura em camadas (N-Lay
 - **Instrutor:** Felipe Aguiar — Tech Educator (DIO)
 - **Carga horária:** 5 horas | **Nível:** Básico
 - **Repositório base (DIO):** [digitalinnovationone/formacao-nodejs/tree/main/projeto-champions](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/projeto-champions)
-- **Status:** Em andamento (`2/30` vídeo-aulas)
+- **Status:** Em andamento (`3/30` vídeo-aulas)
 
 ## Roteiro de aulas
 
