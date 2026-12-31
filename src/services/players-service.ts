@@ -53,7 +53,14 @@ export const updatePlayerService = async (
   id: number,
   statistics: StatisticsModel
 ) => {
+  const data = await PlayerRepository.findAndModifyPlayer(id, statistics);
   let response = null;
-  response = await HttpResponse.ok(statistics);
+
+  if (!data || Object.keys(data).length === 0) {
+    response = await HttpResponse.badRequest();
+  } else {
+    response = await HttpResponse.ok(data);
+  }
+
   return response;
 };
