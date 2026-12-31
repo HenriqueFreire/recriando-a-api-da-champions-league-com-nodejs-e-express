@@ -45,7 +45,7 @@ Models (contratos TypeScript transversais): PlayerModel · ClubModel
 - **Instrutor:** Felipe Aguiar — Tech Educator (DIO)
 - **Carga horária:** 5 horas | **Nível:** Básico
 - **Repositório base (DIO):** [digitalinnovationone/formacao-nodejs/tree/main/projeto-champions](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/projeto-champions)
-- **Status:** Em andamento (`15/30` vídeo-aulas)
+- **Status:** Em andamento (`16/30` vídeo-aulas)
 
 ## Roteiro de aulas
 
