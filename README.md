@@ -23,6 +23,8 @@ API REST em **Node.js + TypeScript + Express** com arquitetura em camadas (N-Lay
 Client (Web / Mobile / REST Client)
    │  (porta 3333 · request / response)
    ▼
+server.ts (sobe o servidor) ──► app.ts (configuração Express) ──► routes.ts
+                                                                     ▼
 Controllers (players-controller, clubs-controller)
    ▼
 Services (regras de negócio e validações)
@@ -32,6 +34,8 @@ Services (regras de negócio e validações)
 Repositories (acesso a dados)
    ├── Players: getListPlayers · getPlayerById · insertPlayer · deletePlayerById · updatePlayerById
    └── Clubs:   getListClubs
+
+Models (contratos TypeScript transversais): PlayerModel · ClubModel
 ```
 
 ## Referências
@@ -39,7 +43,7 @@ Repositories (acesso a dados)
 - **Instrutor:** Felipe Aguiar — Tech Educator (DIO)
 - **Carga horária:** 5 horas | **Nível:** Básico
 - **Repositório base (DIO):** [digitalinnovationone/formacao-nodejs/tree/main/projeto-champions](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/projeto-champions)
-- **Status:** Em andamento (`5/30` vídeo-aulas)
+- **Status:** Em andamento (`6/30` vídeo-aulas)
 
 ## Roteiro de aulas
 
