@@ -9,7 +9,7 @@ API REST em **Node.js + TypeScript + Express** com arquitetura em camadas (N-Lay
 - **Instrutor:** Felipe Aguiar — Tech Educator (DIO)
 - **Carga horária:** 5 horas | **Nível:** Básico
 - **Repositório base (DIO):** [digitalinnovationone/formacao-nodejs/tree/main/projeto-champions](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/projeto-champions)
-- **Status:** Em andamento (`0/30` vídeo-aulas)
+- **Status:** Em andamento (`1/30` vídeo-aulas)
 
 ## Roteiro de aulas
 
